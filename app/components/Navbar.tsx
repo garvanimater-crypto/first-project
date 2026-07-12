@@ -13,12 +13,12 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-slate-900 bg-slate-950/80 backdrop-blur-md">
+    <nav className="sticky top-0 z-50 w-full border-b border-neutral-900 bg-black/80 backdrop-blur-md">
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex h-16 items-center justify-between">
           {/* Logo / Brand */}
           <a href="#" className="text-xl font-bold tracking-wider text-white">
-            Garv<span className="text-cyan-400">.</span>
+            Garv<span className="text-neutral-400">.</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -27,7 +27,7 @@ export default function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium text-slate-300 transition duration-200 hover:text-cyan-400"
+                className="text-sm font-medium text-neutral-300 transition duration-200 hover:text-white"
               >
                 {link.name}
               </a>
@@ -39,7 +39,7 @@ export default function Navbar() {
             <button
               onClick={() => setIsOpen(!isOpen)}
               type="button"
-              className="inline-flex items-center justify-center rounded-md p-2 text-slate-400 hover:bg-slate-900 hover:text-white focus:outline-none"
+              className="inline-flex items-center justify-center rounded-md p-2 text-neutral-400 hover:bg-neutral-900 hover:text-white focus:outline-none"
               aria-controls="mobile-menu"
               aria-expanded="false"
             >
@@ -82,14 +82,14 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden border-b border-slate-900 bg-slate-950 px-6 py-4" id="mobile-menu">
+        <div className="md:hidden border-b border-neutral-900 bg-black px-6 py-4" id="mobile-menu">
           <div className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="text-base font-medium text-slate-300 transition duration-200 hover:text-cyan-400"
+                className="text-base font-medium text-neutral-300 transition duration-200 hover:text-white"
               >
                 {link.name}
               </a>
